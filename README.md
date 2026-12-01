@@ -16,11 +16,11 @@ The [project page](https://stoatworks-labs.com/software/companion-blackmatrix/) 
 
 ## Download
 
-**[v1.0.2](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases/tag/v1.0.2)**
+**[v1.0.3](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases/tag/v1.0.3)**
 
 This release contains:
 
-- [`blackmatrix-1.0.2.tgz`](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases/download/v1.0.2/blackmatrix-1.0.2.tgz) — npm package, 23 KB
+- [`blackmatrix-1.0.3.tgz`](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases/download/v1.0.3/blackmatrix-1.0.3.tgz) — npm package, 23 KB
 - [`companion-module-blackmatrix-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases/latest/download/companion-module-blackmatrix-pkg.tgz) — npm package, 23 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-blackmatrix/releases](https://github.com/stoatworks-labs/companion-module-blackmatrix/releases).
